@@ -1,3 +1,5 @@
+## Welcome
+
 TextMe is a fully Drag and Drop notes organiser. Simply drag text from the text box to copy a selection of text or a note from the notes list to your left to copy an entire note.
 
 Even drag text or a file from the Desktop into TextMe to create a note from the file or text you dragged.
