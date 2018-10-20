@@ -12,6 +12,8 @@ Even drag text or a file from the Desktop into TextMe to create a note from the 
 * Keep TextMe up-to-date! Click the Update button above. (Requires an Internet Connection)
 * Hold down Shift while clicking Delete to delete all notes in the note database.
 
-NOTE: If TextMe crashes or does something it is not meant to (for example TextMe changes the wrong note when the right note is selected) please submit an issue using the link above.
+## Support
 
-Any feature suggestions are welcome as well.
+If TextMe crashes or does something it is not meant to (for example TextMe changes the wrong note when the right note is selected) please submit an issue at https://github.com/pmachapman/TextMe/issues.
+
+This program comes without any warranty, and is licensed under the GPLv3. Use at your own risk.
