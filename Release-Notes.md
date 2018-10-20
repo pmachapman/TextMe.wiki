@@ -1,9 +1,9 @@
 **Version 1.6 Beta (1.5.9999)**
 
-- New: Drag Multiple Files Into TextMe
-- New: Can Change Text Font And Colour
-- New: Can Insert The Current Date And Time
-- New: Can Reset Settings To Program Defaults
+- *New:* Drag Multiple Files Into TextMe
+- *New:* Can Change Text Font And Colour
+- *New:* Can Insert The Current Date And Time
+- *New:* Can Reset Settings To Program Defaults
 - Empty Note On Start Bug Fixed
 - Options Dialog Select Bug Fixed
 - Options Dialog Tab Bug Fixed
@@ -26,12 +26,12 @@
 - Improved ToolTips
 
 **Version 1.5**
-- New: Toolbar
-- New: Settings Dialog Box
-- New: Resizable Window
-- New: Salamander Error Reporting Extension Support
-- New: Pressing Delete In The Note List Deletes The Selected Note
-- New: Window Settings Saved
+- *New:* Toolbar
+- *New:* Settings Dialog Box
+- *New:* Resizable Window
+- *New:* Salamander Error Reporting Extension Support
+- *New:* Pressing Delete In The Note List Deletes The Selected Note
+- *New:* Window Settings Saved
 - Invalid Drag Bug Fixed
 - TextFiles Directory Missing Bug Fixed
 - Web Update Improved
@@ -47,8 +47,8 @@
 - Web Update Pop-Up Advertisements Removed
 
 **Version 1.4**
-- New: Backup and Restore Notes To A Folder Outside of TextMe
-- New: Delete All Notes Feature Added
+- *New:* Backup and Restore Notes To A Folder Outside of TextMe
+- *New:* Delete All Notes Feature Added
 - TextMe Refreshes The Note List Only When Needed
 - Scroll Refresh Bug Fixed
 - Externally Modified First Note Bug Fixed
@@ -83,12 +83,12 @@
 - Settings Multiple Program Bug Fixed
 
 **Version 1.2**
-- New: Web Update
+- *New:* Web Update
 - Install Program Modified
 - Widths Modified
 
 **Version 1.1**
-- New: Read Only Option Added
+- *New:* Read Only Option Added
 - Renamed to TextMe Notes Organiser - Standard Edition
 
 **Version 1.0.1**
